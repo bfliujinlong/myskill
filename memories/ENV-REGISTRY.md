@@ -370,3 +370,16 @@ Windows 机（用户名 EDY/bXfyalongx，WSL 用户名 Manju，D:\Work\日常\�
 初评只收 3 份 PDF：课题申报书 + 课题申报活页(匿名评审) + 原创性与诚信申报承诺书。
 官方模板 https://xiaowaibao.oss-cn-shanghai.aliyuncs.com/ytywenjian/2026chuyingbei/ 下三个 docx。
 评审 6 维：选题价值/问题意识/研究设计/可行性/创新意识/表达规范。工作目录 ~/chuyingbei/。
+
+## 2026-11-24 superagent大盘点(详见 /home/ubuntu/work/superagent-总账-2026-11-24.md)
+- skills: 285活跃+35归档。归档5个重复: cloud/free-model-guard(留root版), web/blocked-page-recovery(留research/), software-development/codebase-inspection(留github/), mig-std/{brand-doc-kit,mig-quotation}(留根级)。
+- cron修复: ①905b3955de1a(OCI每日播报) deliver all→telegram:5701842056(钉钉无主动推webhook); ②2d995a116710(GCP监控) prompt旧机器路径/home/bfyalong→/home/ubuntu/.hermes/scripts/gcp-billing-monitor.py, 但本机gcloud未认证数据为空(待用户决策重认证or停); ③oci-disk-cleanup.sh两处bug已修(LOG→/data/sysmove/home/.hermes/logs/ + SYS_BEFORE→SYS_USAGE)实测exit 0; ④3c096b9ceba8/3a379227c5d0(oci-monitor daily/hourly)已pause, 数据源/home/ubuntu/oci-monitor/不存在(连败524/22次), 重建待决策。
+- litellm(:4000)在服78模型, config=/home/ubuntu/.litellm/config.yaml(autostart脚本内master key)。cb2openai(:4100)正常。主链cb-official, fallback cb-hy4→sonnet。
+- CLI子代理版本: codex 0.171.0, claude 2.1.331, kiro-cli 3.1.0, traecli 0.215.0, qodercli 1.1.81。panel4圆桌在/home/ubuntu/panel4/。
+
+## 浏览器自动化通道（2026-11-24 切换）
+- browser-use 云浏览器(cloud_provider: browser-use)不稳定：连上即断"no close frame"，疑似配额/通道故障。
+- 已改为本地常驻 Chromium：config.yaml browser.cdp_url=http://127.0.0.1:9333（优先级高于云，改配置无需重启 gateway，CLI 每次调用读盘）。
+- 本地浏览器启动方式：terminal background=true + persist_on_release，二进制 ~/.cache/ms-playwright/chromium-1255/chrome-linux-arm64/chrome，profile=/data/sysmove/home/.hermes/cache/browser/chromium，--remote-debugging-port=9333 --no-sandbox。
+- 守护进程挂了清理：kill browser_harness.daemon + 删 ~/.config/browser-harness/runtime/bu-default.{pid,sock} + /run/user/1001/hbh-*（pkill -f 会误杀自己的 shell，先 pgrep 再 kill）。
+- Quick(quick2) 已登录：IAM Identity Center portal d-90663c9c41.awsapps.com → SAML → us-east-1.quicksight.aws.amazon.com/sn/account/SunJiaqing。TOTP 全自动（vault_e67a946c8ad4）。

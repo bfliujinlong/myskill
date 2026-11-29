@@ -86,3 +86,17 @@ memory 变更文件:
 - memories/CHANGELOG.md
 - memories/MEMORY.md
 
+## 2026-11-22
+
+memory 变更文件:
+- memories/CHANGELOG.md
+- memories/ENV-REGISTRY.md
+- memories/MEMORY.full.backup.20261021.md
+
+
+## 2026-11-29
+
+memory 变更文件:
+- memories/ENV-REGISTRY.md
+- memories/local/quick-status-20261127.md
+
