@@ -1,9 +1,13 @@
 ---
 name: deep-research
 description: Use when 深度研究某主题并出带引用报告. 四段流水线双模式.
-version: 0.2.0
-author: hermes
+version: 0.3.0
+author: Hermes Agent
 license: MIT
+metadata:
+  hermes:
+    tags: [research, report, html-output]
+    related_skills: [research/grounded-citations, impeccable, text-deai]
 ---
 
 # Deep Research（对标 AWS Quick Research 的研究流水线）
@@ -76,6 +80,7 @@ license: MIT
 通用规则：
 - 写入 `/home/ubuntu/research/<主题>-<日期>.md`
 - 交付：Telegram 发摘要 + `MEDIA:` 附件发全文；长报告必须发文件
+- **HTML 默认**：用户说「输出 html / 没有特殊情况输出 html」即转单文件 HTML（黑灰红禁蓝 + 内嵌 SVG + impeccable 闸门 + browser QA），配方见 `references/html-report-output.md`
 - 用户要 docx 时用 ~/build_*.py 风格生成（黑灰禁蓝，模版无颜色无 AI 感）
 
 ## 红线
@@ -93,4 +98,5 @@ license: MIT
 | 并行子研究 | delegate_task |
 | 交叉验证 | panel.py 圆桌（/home/ubuntu/panel4/，串行） |
 | 引用规范 | research/grounded-citations |
+| HTML 转换 + 设计闸门 | references/html-report-output.md · `~/.hermes/skills/impeccable/scripts/impeccable detect` |
 | 发布 | MEDIA: Telegram / pubdoc 飞书+钉钉 |

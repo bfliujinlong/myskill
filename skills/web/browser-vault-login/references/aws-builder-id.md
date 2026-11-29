@@ -22,6 +22,7 @@
 | 填邮箱后进了注册/建新账号流 | 邮箱拼错，AWS 按新用户处理；核对 vault |
 | 密码通过、仍跳 MFA（用户称已删） | 还有残留设备，或删的是 IAM MFA，或旧 session 缓存 |
 | TOTP 全新码+钟准仍被拒 | setup key 不是该账号注册的那把 |
+| 门户显示用户名但 SAML 直达链接 "You don't have access" / QuickSight access_denied / quick.aws.com 落营销页 | 门户 cookie 活着但应用会话死 → clearBrowserCookies 后重走全流程 |
 | 提交后 about:blank | 跳转域名解析失败或恢复链接不可跟随 |
 | 标签页在 browser_exec 调用之间变 about:blank | 无头标签页被回收（尤其 browser_vault fill 失败后）→ 见下方"单调用配方" |
 
@@ -42,3 +43,14 @@
 ### 登录后
 - 成功进 `https://quick.aws.com/sn/account/<acctId>/start/chat`，title=Quick。
 - **Quick Free 有月度额度**：耗尽后页面提示 "You've hit your monthly limit. Next refresh in N days."，聊天输入框 disabled，无法使用，须等刷新（非登录问题）。
+
+## 组织账号链路（IAM Identity Center access portal，与 Free 账号是两套入口）
+- 入口是 `https://d-<目录ID>.awsapps.com/start`（access portal），不是 quick.aws.com；密码页仍走 Builder ID，MFA 用 authenticator TOTP（vault 条目带 otp_secret，进程内解密+Fernet 配方同上）。
+- 门户页文本已含用户名 ≠ 应用可用：这只说明门户 cookie 活着；应用列表在 Applications 标签下，但**该 SPA 标签点击经常不渲染列表**——保存应用的 SAML 直达链接（形如 `.../start/#/saml/default/AmazonQuick/ins-<id>`）直接进应用。
+- 应用域深链（如 `us-east-1.quicksight.aws.amazon.com/sn/account/<ws>`）返回 "We can't find the page" 时先回 SAML 直达链接重建会话；**若 SAML 链接本身返回 "You don't have access to this application" → 应用会话彻底死**，`cdp('Network.clearBrowserCookies')` 后重走全流程登录，别在 SAML/深链之间循环重试。
+
+## IDC platform 登录表单形态（`us-east-1.signin.aws/platform/d-*/login`，组织账号密码/MFA 页）
+- 输入框**无 name 属性**，id 为 `awsui-input-N` 按步骤自动编号（用户名 type=text → 密码 type=password → MFA placeholder 'Enter code'）；按 name 或固定 placeholder 写的选择器必失配。
+- 每步只渲染一个可见字段：用「第一个可见 input[type=text/password/tel]」枚举定位 + `fill_input`（React 受控，直接赋 value 无效），提交按钮按 `/next|continue|sign in/i` 文本匹配。
+- 与 Free 注册漏斗不同：这里密码框是真 `type=password`（Free 漏斗是 type:text 伪装），别套用下方旧配方里的选择器。
+- MFA 页拒码提示 "Looks like this code isn't right" 后表单仍在原页，可当场重试；但时钟已校验 + 新鲜码仍拒 = 密钥错，重试无意义，升级给用户（三窗口诊断 / 重绑验证器）。

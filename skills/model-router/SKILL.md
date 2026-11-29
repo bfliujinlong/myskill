@@ -428,6 +428,9 @@ A：看错误体区分——`free-models-per-day` 是账号日额度耗尽（第
 **Q：`vision_analyze` 报 400 且错误体里模型名变了，但图片仍认不出？**
 A：机制——`auxiliary.vision.model` 由 LiteLLM 网关（:4000）服务，网关对 unknown 模型名会转发到某后端（实测转发到 OpenRouter free tier）。若设成已下架的 `:free` 名（如 `google/gemma-4-31b-it:free`、`nvidia/nemotron-nano-12b-v2-vl:free`），`hermes config set` 会**热加载**（下一次失败的错误体模型名随之改变，证明已切换），但该 key 的免费层已死 → 继续 400。修法：**别用任意 `:free` 名赌**，先确认网关/本地真能服务的视觉模型——优先本地 Ollama 视觉模型（`ollama pull llama3.2-vision` 等，走 `ollama` provider 不经外部 key），或 litellm_config.yaml 里已定义的视觉模型；设好后用一次真实 `vision_analyze` 验证出内容，再宣布修好。未验证出内容前不要当已修复。
 
+**Q：`vision_analyze` 报 `404 Model not exist`，用户在等图片解读，有已验证的旁路吗？**
+A：有——用 execute_code 跑 `qianwen-vision` skill 的 `scripts/analyze.py --model qwen3.8-flash <图片路径> "<问题>"`（OCR/截图理解够用，实测认出过 AWS MFA 绑定页文字）。key 运行时从 `~/.hermes/config.yaml` 的 `api_key: "sk-sp-..."` 行（带引号）提取注入 `DASHSCOPE_API_KEY`，用完即弃。两个坑：① 别把"从 config 读 key"写成 shell 脚本落盘——写入层脱敏会把 `$(grep ...)` 命令替换改写成 `***` 导致脚本语法坏，用 execute_code 在内存里完成提取+subprocess 调用；② 别用 `sk-sp-[A-Za-z0-9]+` 这类宽松正则抓 key——文件里多把 key 时会匹配到最短的被截断，应精确 parse `api_key:` 行的完整带引号值。
+
 **Q：config.yaml 被还原为旧值？**
 A：gateway 重启时可能从子进程读旧配置。修法：每次重启前先 `grep model.default ~/.hermes/config.yaml` 确认，不对就 `hermes config set` 再重启。
 

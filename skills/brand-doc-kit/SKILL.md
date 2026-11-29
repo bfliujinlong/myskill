@@ -73,7 +73,7 @@ scripts/
   build_variant.py       # 生成厂家变体 md（骨架 + 附录 E）
   vendor_kb.py           # 厂家专有基线：8 大域 × 5 厂家 + 工具/验收/商务/IaC
   verify_brand_variants.py  # 开箱核验：色值/附录E/串用/差异度
-templates/               # 20 份预生成变体（4 类 × 5 厂家）
+templates/               # 20 份预生成变体（4 类 × 5 厂家）+ pptx_deck_anchnet_skeleton.js（安畅风格 PPT 骨架：调色板/组件函数/版式约定，配 pptx skill 使用）
 ```
 
 ## 维护纪律

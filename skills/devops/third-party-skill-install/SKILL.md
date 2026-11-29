@@ -1,6 +1,6 @@
 ---
 name: third-party-skill-install
-description: Use when 安装 GitHub 第三方 skill：克隆数据盘、装依赖、验证、软链三处。
+description: Use when 安装 GitHub 第三方 skill/npx 工具：克隆数据盘、装依赖、验证、软链五端。
 version: 0.1.0
 author: Hermes Agent
 license: MIT
@@ -29,12 +29,13 @@ tags: [skill安装, github, 数据盘, 软链]
 4. **个性化配置**：把模板配置（profile/example 文件）填成用户真实数据（见下「配置来源」），绝不保留模板默认值交付。
 5. **验证**：优先找**无需凭证的官方 demo/自检命令**（如 `<tool>-demo`、`npm run doctor`、最小 init 命令）——它能在不配模型/云凭证的前提下跑通核心链路，是「装好了」的最强证据；跑通后把真实输出（任务数/通过项）报给用户。全绿（或仅剩已如实说明的可选组件警告）才算装好。
    需要云凭证/付费账号才能跑的部分（Vertex/gcloud、Docker、付费 API）先**不阻塞交付**：说明差什么、装好无凭证部分的能力边界，让用户决定是否继续。
-6. **软链三处**（单一真源，改一处三端生效）：
+6. **软链五端**（单一真源，改一处全端生效；kiro/workbuddy 目录不存在则跳过）：
    ```bash
-   ln -sfn /data/skills-src/<name> ~/.hermes/skills/<name>
-   ln -sfn /data/skills-src/<name> ~/.claude/skills/<name>
-   ln -sfn /data/skills-src/<name> ~/.codex/skills/<name>
+   for d in ~/.hermes/skills ~/.claude/skills ~/.codex/skills ~/.kiro/skills ~/.workbuddy/skills; do
+     ln -sfn <canonical-path> $d/<name>
+   done
    ```
+   canonical-path 优先用 npx 安装器自建的 `~/.agents/skills/<name>`（多 agent 共享约定），手工克隆的仓库用 `/data/skills-src/<name>` 或其 skills/<name> 子目录。
 7. **交付话术**：报「安装位置 + 验证结果（doctor 输出摘要）+ 一句话怎么用」，并主动给一个可立即试跑的最小任务让用户验收。
 
 ## Pitfalls
@@ -47,6 +48,10 @@ tags: [skill安装, github, 数据盘, 软链]
 - 背景安装完成通知（INTERNAL NOTIFICATION）到达时安装可能早已验证完毕——只需一句话确认收尾，不重跑流程。
 - **不要把 `mv`/`rm -rf` 与重型安装、网络探活拼成一条大命令**：含目录移动/删除的命令会触发确认护栏，用户不在时整条超时作废，连带后面本可成功的安装一起丢掉。拆成「迁移→安装→探活」三个小步，每步独立可重试。
 - Python 仓库的 extras（`.[render,bridge]` 类）常拉起 litellm/浏览器等重依赖，先装核心包 `-e .` 验证主链路，确认用户真要那些能力再补 extras。
+- npx 安装器（impeccable 类）的 `--providers=` 是白名单：传未知 provider 直接报 `Unknown provider(s)` 整条失败——先用受支持的 provider 装，不支持的 agent（如 workbuddy）事后手动 `ln -sfn ~/.agents/skills/<name>` 补软链。
+- 这类安装器可能只给某 agent 挂 hooks 而不落 skills 目录条目（Codex 走 ~/.agents + hooks.json）：补一条软链到该 agent 的 skills 目录，skill 才可被显式发现/调用。
+- 装完用引擎 CLI 对含已知反模式的样例文件跑一次 detect/冒烟（如 impeccable detect 一个紫渐变测试页），拿到真实命中输出才算「可用」；只 `--help` 通过不算。
+- 用 browser_exec 往回传文件时，相对路径落在 harness 的 cwd（宿主机上 find 不到）——一律写绝对路径 `/tmp/<name>` 再由 terminal/read_file 读取。
 
 ## 配置来源（个性化不编造）
 

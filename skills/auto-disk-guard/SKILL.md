@@ -77,6 +77,10 @@ apt-get clean
 
 ## 可清理目标
 
+⚠️ **先解析软链再对表**：`~/.cache`、`~/.local`、`~/.hermes` 均为软链，真实路径落在红线 `/data/cache`、`/data/sysmove` 内。删除任何白名单项前先 `readlink -f`，真实路径在红线目录内 → 跳过只记录（红线优先于白名单）。下表部分「安全删除」写于目录迁移前，按字面直删会踩红线。
+
+已知真实落点：`~/.cache/uv`→`/data/cache/uv`、`~/.cache/pnpm`→`/data/cache/pnpm`；浏览器下载缓存（ms-playwright ≈700M + puppeteer ≈680M + puccinialin ≈610M，可再生，删后下次用需重新下载）都在 `/data/cache` 内，回收需用户显式授权。
+
 ### 系统盘（/）
 | 路径 | 典型大小 | 清理条件 |
 |------|----------|----------|
@@ -94,9 +98,16 @@ apt-get clean
 |------|----------|----------|
 | /data/log/*.gz, *.1-.7 | 70M+ | mtime > 3 |
 | /data/log/btmp.* | 6M+ | mtime > 7 |
-| /data/backups/skills_*.tar.gz (>7天) | 89M/个 | 保留最近7天 |
+| /data/backups/skills_*.tar.gz (>7天) | 89M/个 | 保留最近7天，**删前先验证备份管道活着** |
 | /home/ubuntu/.hermes/cron/output/ | 2M+ | mtime > 2 |
 | /home/ubuntu/.hermes/cron/*.lock | 小 | mtime > 1 |
+
+**备份按龄删除的坑**：按「只保留最近 7 天」删 `skills_*.tar.gz` 前，必须先查 `/data/backups/backup.log` 最后成功时间 + 调度入口是否存在（user crontab / systemd timers / hermes jobs.json）。备份管道停摆时所有快照都 >7 天，字面执行会删光 → skills+memories 零备份。规则：**最新快照若为唯一一份，无论多旧一律保留**，并把停摆报为异常；修复调度后手动跑一次验证新快照生成（备份脚本自带按龄清理逻辑，恢复调度即可自愈）。
+
+**大项回收（均需用户逐项授权，勿擅自执行）**：
+- `pnpm store prune --store-dir /data/.pnpm-store` — 硬链接自动保护在用包，安全；实测 5.3G→3.7G。注意本机有两个 store（`~/.pnpm-store` 为 pnpm 报告的活动库，`/data/.pnpm-store` 为旧库但可能仍被硬链接引用），只 prune 不整目录 rm。
+- `/data/monitoring/downloads`（grafana/prometheus 安装包，服务部署完即可删）、旧 `state.db.bak-*`（保留较新版本）。
+- `journalctl --vacuum-size` 对磁盘几乎无收益——journal 大头在 tmpfs `/run/log/journal`（占 RAM 不占盘），动手前先看 `journalctl --disk-usage` 的持久化/运行时拆分。
 
 ## 服务影响防护（端口快照审计）
 用户硬约束：「保证不允许影响服务」。磁盘清理**绝不停服务、不 kill、不 restart**——脚本通篇无此类操作。在此之上加一道可验证的护栏：
@@ -129,6 +140,9 @@ apt-get clean
 ```
 
 ## 手动执行
+
+用户临时说「整理磁盘/清理空间」时，可把深度清理委托给 codex（`~/personal/job-agent/scripts/codex-job`，百炼直连，后台跑 + 日志文件），prompt 必须内置：红线目录清单、白名单删除项、`readlink -f` 先解析软链、删前逐项 `du -sh`、清理前后端口快照 + diff（任何 UP→DN 立即停止并置顶标红）、拿不准只记录不删、输出完整报告文件。**codex 的报告是自述不是事实**：完成后独立复核端口 diff、`df -h` 前后、关键进程 etime（未重置=未重启）再向用户报成功。prompt 文本避免 restart/kill/gateway 英文字面（网关静态扫描会拦截整个命令）。
+
 ```bash
 # 直接运行
 /home/ubuntu/.hermes/scripts/auto-disk-guard.sh

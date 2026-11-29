@@ -40,6 +40,17 @@ related_skills: [personal-life]
 4. **交还用户**：明确告知"请登录平台自行粘贴提交"，不代投
 5. 维护 `~/personal/resume/投递追踪.md` 记录投递状态
 
+## JD 适配快评与婉拒（高频请求）
+用户丢来 JD/猎头 InMail 问「合适吗」时，不必开圆桌，直接快评：
+1. 读 `~/personal/resume/KimLiu_Resume_CN_Baseline.md` 作事实基线（不凭记忆）。
+2. 输出对照表：JD 要求 | 用户实际情况 | ✅⚠️❌，逐条判定。
+3. **硬性需求一票否决**：核心技能域缺失（如要求 ERP 实施而只有 CRM 支持经验）直接 NO-GO，不被软性匹配（年限/语言/PMP）拉高；建议夸简历=埋雷，绝不提出。
+4. 隐性成本必须算给用户：时区重叠折算成上海作息（EST 白天班=通宵）、C2C/合同制折算自担税社保后的实得、与该资历市场价对比判断报价诚意、recruiter 所在地暗示的目标人群（如 TN visa=拉美近岸价）。
+5. 结论三档：GO / 边缘 / NO-GO；「边缘」或重大决策再升级 panel4 圆桌。
+6. 用户要婉拒 → 英文草稿三段式：感谢 + 具体不匹配原因（方向/时区，点到为止不贬低对方）+ 留门（写明欢迎哪类岗位再联系，如 cloud migration/architecture/TAM）。落款 Jinlong (Kim) Liu。**不代发**，交用户自行回复。
+7. **可发送文本一律用 ```text 代码块交付**：婉拒信、回复猎头私信等用户要一键复制的草稿，不放在引用块里、不夹格式解说；首次交付后若用户说「直接让我可以复制」，重发纯代码块版即可，不重写内容。
+8. **打分证据边界**：job-agent（`~/personal/job-agent/`，引擎 `scripts/codex-job`）五维打分只能引用 `base/` 简历原文，base 里没有的真实经历（如在做的企业 AI 项目）不得计入。若分数偏低是因 base 简历缺真实经历，正确顺序是：事实清单给用户确认 → 走去 AI 味闸门（doc-forge 强制）更新 base 简历 → 重打；重打必须盲评（prompt 明言不参考旧分数避免锚定，先 cp 旧分为 score-v1.* 对照），绝不在证据不变时拔高分。用户拍板婉拒后跑 `append_event.py --to rejected --by user` 记账（sent 及之后状态只能 by=user）。
+
 ## 输出位置
 - 源/产物：`~/personal/resume/`
 - 投递记录：`~/personal/resume/投递追踪.md`
