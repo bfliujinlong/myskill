@@ -1,6 +1,6 @@
 ---
 name: fde-deployment
-description: "Forward Deployed Engineer 端到端部署编排：把客户从首次接触到交付运维的全链路，按 FDE 作战原则串成可复用系统。触发词：FDE、端到端、售前一条龙、客户交付、部署系统、前线部署、拿单到交付、OPC 交付。固化 Result Owner 兜底红线 + 调用 solution-delivery/spreadsheet-delivery/ai-demo-builder/roles-* 等子技能产出真实文件，而非只聊。"
+description: Forward Deployed Engineer 端到端部署编排：把客户从首次接触到交付运维的全链路
 version: 0.1.0
 author: Hermes Agent
 license: MIT

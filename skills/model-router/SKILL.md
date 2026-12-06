@@ -1,6 +1,6 @@
 ---
 name: model-router
-description: "按任务难度分层路由：主力 qwen3.8-max(alibaba-cn token-plan)，简单任务优先本地 Ollama，难任务 Azure gpt-4o，免费池(Mistral/OpenRouter)作中间档兜底。每小时探测并写分层路由表。"
+description: 按任务难度分层路由：主力 qwen3.8-max(alibaba-cn token-plan)
 version: "0.4.0"
 author: "Hermes Agent"
 license: "MIT"

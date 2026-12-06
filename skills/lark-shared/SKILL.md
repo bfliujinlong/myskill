@@ -1,7 +1,7 @@
 ---
 name: lark-shared
 version: 1.1.0
-description: "Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing scopes, revoking authorization, or handling _notice JSON."
+description: lark-cli 认证安装与环境检查
 metadata:
   requires:
     bins: ["lark-cli"]

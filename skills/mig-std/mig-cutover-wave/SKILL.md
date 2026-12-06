@@ -1,5 +1,6 @@
 ---
 name: mig-cutover-wave
+description: 分批割接波次编排
 ---
 
 # 切换波次计划生成（资源清单级，mig-cutover-wave）

@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-ppt
-description: 对 PowerPoint (.pptx) 文件执行脱敏处理。使用 python-pptx 读取和修改演示文稿，将真实客户标识替换为代号或 [REDACTED]，保留 SLA 数据、架构描述、案例数据等业务信息。处理所有幻灯片、文本框、表格、备注。
+description: 对 PowerPoint (.pptx) 文件执行脱敏处理。使用 python-pptx 读取和修改演示文稿
 ---
 
 # PPT 脱敏 Skill

@@ -1,6 +1,6 @@
 ---
 name: mig-quotation
-description: "【离线兜底实现，非首选路由】当用户要求「出报价单 / 测算人天 / 算多少钱」时，按 AC-MIG 计价模型把资源规模换算成角色×人天明细并生成报价单。路由说明：首选 `presales/pcs-quotation`（同一 AICC 能力 Generate-Quotation 的 10-29 升级版）；仅当 `aicc.execute_skill` 不可达、需要纯本地确定性计算时才用本 skill——本 skill 的价值在于 4 个已实测可跑的本地脚本（calc_total / validate_pricing / validate_quote / xlsx_from_md），无网络依赖。主触发是目标产物（报价单），不是已有评估报告。能力边界：只做工作量测算与报价表生成；不写 SOW 正文（归 mig-sow-generator，其第 14 章引用本 skill 结果）、不做技术选型建议、不自行让步折扣与账期。"
+description: 【离线兜底实现，非首选路由】当用户要求「出报价单 / 测算人天 / 算多少钱」时
 风险等级: 只读
 输入参数: "初始资源评估报告（资源数量与规格、数据量）、项目类型与复杂度系数、单价基准（默认 $350/人天）、是否多区域/异构数据库、交付语言要求"
 依赖工具: [terminal, read_file, write_file]

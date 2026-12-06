@@ -1,6 +1,6 @@
 ---
 name: mig-survey-table
-description: "云迁移阶段 02 调研（第 1 次调研）：按目标云 profile 生成双语调研表（客户信息/合规安全/网络/资源清单/应用拓扑/数据库/非功能需求/云差异），供客户访谈与资源表采集。触发词：调研表、客户访谈、需求调研、资源清单采集、初步问题、第1次调研。"
+description: 云迁移阶段 02 调研（第 1 次调研）：按目标云 profile 生成双语调研表（客户信息/合规安全/网络/资源清单/
 version: 2026-10-31.001
 author: Hermes Agent
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: migration-plan-gen
-description: "基于 AWS / Azure / Google Cloud 等云厂商的产品规格文档与白皮书，生成针对阿里云的等价或类似解决方案。读取客户提供的源产品规格文档，输出可落地的阿里云架构图、组件清单、限制说明、改造清单。"
+description: 基于 AWS / Azure / Google Cloud 等云厂商的产品规格文档与白皮书
 description_zh: "跨云迁移方案生成（AWS/Azure/GCP → 阿里云）"
 description_en: "Cross-cloud migration plan generation"
 version: 1.0.1

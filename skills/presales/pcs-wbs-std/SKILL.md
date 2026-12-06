@@ -1,5 +1,6 @@
 ---
 name: pcs-wbs-std
+description: 标准 WBS 工作分解与排期
 ---
 
 # 通用项目 WBS 生成（pcs-wbs-std）

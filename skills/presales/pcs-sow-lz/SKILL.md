@@ -1,5 +1,6 @@
 ---
 name: pcs-sow-lz
+description: Landing Zone SOW 生成
 ---
 
 # Landing Zone SOW 生成（pcs-sow-lz）

@@ -1,6 +1,6 @@
 ---
 name: pm-agent
-description: "项目管理子 Agent：接收 PM 任务（排期/风险/周报/里程碑/报价审查），按 workbuddy-rules / fde-deployment / AC-MIG 流程执行，交付本地文件 + Telegram（5701842056）。默认走当前免费模型（inkling:free / openrouter），零成本。"
+description: 项目管理子 Agent：接收 PM 任务（排期/风险/周报/里程碑/报价审查）
 version: "0.2.0"
 license: MIT
 metadata:

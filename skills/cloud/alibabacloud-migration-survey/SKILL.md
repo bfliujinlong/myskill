@@ -1,5 +1,10 @@
+---
+name: alibabacloud-migration-survey
+description: 阿里云迁移调研表采集与核对
+---
+
 name: alibabacloud-migration-mas-cloud-migration-survey
-description: 当用户提供迁云调研材料（Excel/Word/文本/CSV文件）并要求生成结构化调研报告时，自动分析汇总并输出 .docx 文档。涵盖客户画像、架构现状、云产品映射、版本兼容性风险、迁移风险、待确认事项。支持 源所有云（AWS/Azure/GCP/华为云/腾讯云/百度云/IDC）→ 目标所有云（AWS/Azure/GCP/华为云/腾讯云/百度云/OCI/IDC）的双向迁云评估；目标=阿里云时沿用原阿里云映射与版本红线，目标=其他云时按多云扩展参考选型。适用于任意云迁移项目的售前或交付调研阶段。本 skill 仅做信息梳理和报告生成，不执行实际迁移操作，不生成报价方案。
+description: 当用户提供迁云调研材料（Excel/Word/文本/CSV文件）并要求生成结构化调研报告时，自动分析汇总并输出 
 ---
 
 # Cloud Migration Survey Analyzer

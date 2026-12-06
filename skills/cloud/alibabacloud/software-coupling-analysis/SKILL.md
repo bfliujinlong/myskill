@@ -1,6 +1,6 @@
 ---
 name: software-coupling-analysis
-description: "基于功能与依赖关系分析目标系统（迁移前后的代码、文档、架构图），绘制模块间的依赖/调用关系图，识别耦合点、循环依赖、单点故障等。在产品重构、跨云迁移、技术栈替换、架构治理场景下使用。"
+description: 基于功能与依赖关系分析目标系统（迁移前后的代码、文档、架构图），绘制模块间的依赖/调用关系图，识别耦合点、循环依赖
 description_zh: "软件解耦关系分析与依赖图绘制"
 description_en: "Analyze software coupling and module dependencies"
 version: 1.0.1

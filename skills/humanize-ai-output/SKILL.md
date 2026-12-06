@@ -1,6 +1,6 @@
 ---
 name: humanize-ai-output
-description: Use when polishing AI-generated or AI-assisted Chinese writing, English writing, bilingual copy, presentation/document language, design briefs, or image prompts to reduce stiff, generic, templated, over-polished, translation-like, or obviously AI-shaped output while preserving meaning.
+description: Use when polishing AI-generated or AI-assisted Chinese writi
 ---
 
 # Humanize AI Output

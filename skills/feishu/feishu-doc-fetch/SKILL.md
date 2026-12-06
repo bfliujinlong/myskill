@@ -1,6 +1,6 @@
 ---
 name: feishu-doc-fetch
-description: "读飞书 wiki / docx / sheets / slides 链接并整理内容. Use when 用户发飞书文档/wiki/表格/幻灯片链接要读内容或梳理纪要."
+description: 读飞书 wiki / docx / sheets / slides 链接并整理内容
 version: 1.0.0
 author: Hermes Agent
 license: MIT

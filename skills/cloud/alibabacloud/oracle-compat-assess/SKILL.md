@@ -1,6 +1,6 @@
 ---
 name: oracle-compat-assess
-description: "Oracle 数据库到阿里云的兼容性评估。覆盖 PL/SQL 包、存储过程、触发器、序列、DBLink、Job、Scheduler、用户自定义类型、字符集、时区、特殊权限。给出 PL/SQL → PolarDB / ADAM 的兼容度与改造清单。"
+description: Oracle 数据库到阿里云的兼容性评估。覆盖 PL/SQL 包、存储过程、触发器、序列、DBLink、Job
 description_zh: "Oracle 兼容性评估（PolarDB / ADAM / OceanBase）"
 description_en: "Oracle compatibility assessment for Alibaba Cloud"
 version: 1.0.1

@@ -1,6 +1,6 @@
 ---
 name: memory-archive
-description: Use when 需要查询历史记忆明细(飞书/OCI账单/dsh隧道/投标模板/项目/环境配置等)但主记忆已精简, 按需从references/读取, 不占每轮注入token.
+description: Use when 需要查询历史记忆明细(飞书/OCI账单/dsh隧道/投标模板/项目/环境配置等)但主记忆已精简
 ---
 
 # Memory Archive

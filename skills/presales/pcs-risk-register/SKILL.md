@@ -1,5 +1,6 @@
 ---
 name: pcs-risk-register
+description: 风险登记册编制与跟踪
 ---
 
 # 项目风险登记册生成（pcs-risk-register）

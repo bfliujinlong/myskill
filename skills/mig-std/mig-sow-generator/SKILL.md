@@ -1,6 +1,6 @@
 ---
 name: mig-sow-generator
-description: "【离线兜底实现，非首选路由】当用户要求「生成 SOW / 工作说明书 / 出 SOW 文档」时，基于项目信息表与资源评估报告生成 SOW。两套模板按交付模式二选一：**服务包模式**（`templates/SOW模板_服务包模式.md`，9 章 + 4 附录，含 RACI 责任矩阵 / SLA 四级 / PCR 变更流程 / 乙方排除项 / 分模块独立验收，事实源 `references/real_sow_yuanjing.md`）与**技术方案模式**（`templates/SOW模板.md`，标准 14 章）。判定：客户要求是「服务包/按系统数验收/不按人天结算」或涉及 RACI、SLA、PCR、排除项 → 服务包模式（默认）；客户要求偏架构设计与技术深度 → 技术方案模式。路由说明：首选 `presales/pcs-sow`；仅当 `aicc.execute_skill` 不可达时才用本 skill，复用 `scripts/build_docx.py`（`--brand` 套厂家色系，默认黑灰）。能力边界：只写 SOW 正文与交付物清单；不做报价测算（归 mig-quotation，商务章只引用其结果）、不做 HLD/LLD 方案设计。"
+description: 【离线兜底实现，非首选路由】当用户要求「生成 SOW / 工作说明书 / 出 SOW 文档」时
 风险等级: 只读
 输入参数: "项目信息表（mig-project-intake 产出）、初始资源评估报告（mig-resource-assessment 产出）、交付语言要求（中文/英文/双语）、客户名是否匿名"
 依赖工具: [read_file, write_file, execute_code]

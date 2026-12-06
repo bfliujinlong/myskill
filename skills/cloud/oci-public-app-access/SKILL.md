@@ -102,7 +102,16 @@ ingress:
   - service: http_status:404
 ```
 
-After editing, restart: `sudo systemctl restart cloudflared.service`
+**先判断 ingress 来源——这一步决定后面所有改配置的动作是否有意义。** 看 `systemctl cat cloudflared | grep ExecStart`：
+
+| ExecStart 形态 | ingress 实际来自 | 改哪里 |
+|---|---|---|
+| `tunnel run --token <...>` / `--token-file <...>` | **Cloudflare 控制台/API 远程下发** | 本地 `config.yml` 被彻底忽略，改文件必无效（表现为无论怎么重启都 530/502）。必须走 API，见 `references/cloudflared-remote-ingress.md` |
+| `tunnel run <name>` / `--config <file>` | 本地配置文件 | 改文件 + `systemctl restart cloudflared` |
+
+**ingress 顺序就是匹配优先级**：`path` 规则必须写在**同一个 hostname 的兜底规则之前**。兜底规则（无 path）先匹配，path 规则永远不命中——这是「配置看着写对了但 404/502」的头号原因。
+
+改完本地配置（仅本地配置文件情形）重启：`sudo systemctl restart cloudflared.service`
 
 Then external services (Twilio, Stripe, etc.) can send webhooks to `https://sms.aihubcloud.cn/` and the tunnel routes them to your local service.
 
@@ -158,6 +167,32 @@ DNSSEC=no
 EOF
 sudo systemctl restart systemd-resolved
 ```
+
+## Pitfall: 530 + `error code: 1033` = 隧道没连上，别去查源站
+
+`error code: 1033` 是 Cloudflare 的 Argo Tunnel 错误页：边缘收到请求但没有任何健康的 tunnel 连接。第一步永远是 `journalctl -u cloudflared -n 50 --no-pager`，两种典型：
+
+| 日志 | 含义 | 修法 |
+|---|---|---|
+| `Failed to read token file: open /etc/cloudflared/token: no such file` | unit 指错 token 文件；`Restart=always` 把它变成无限重启循环（重启计数上万、CPU 空烧、机器被拖慢） | 改 unit 指向真实 token 文件，或 `systemctl disable --now` 掐掉循环 |
+| unit 用 `--url http://127.0.0.1:80` | 那是 quick tunnel，临时隧道会过期 | 换成命名隧道 + `--token-file` |
+
+反过来：公网返 **401/403 是好消息**，说明隧道通了、源站认证层活着。别把 401 当故障修。
+
+## Pitfall: curl 默认 UA 被 Cloudflare 拦 403
+
+公网复测必须带浏览器 UA：`curl -A 'Mozilla/5.0 ...' -o /dev/null -w '%{http_code} %{size_download}'`。若某子域 403 而本地端口直接 `curl 127.0.0.1:<port>` 返 200，先怀疑 CF 的 bot/WAF 规则，不要改源站。
+
+## Pitfall: token 权限不足时加不了 DNS 记录
+
+隧道能改（`cfd_tunnel/<id>/configurations` PUT 成功）不等于能建 DNS。缺 `Zone.DNS:Edit` 的 token 会在建记录时返回 `Authentication error (code 10000)`，与 zone 是否存在无关。独立子域需要用户自己在 CF 控制台加 CNAME `<sub>` → `<tunnel-id>.cfargotunnel.com 并开橙云代理，或换一个带 `Zone.DNS:Edit` 的 token。
+
+## 静态单文件上线（题库 / 报告 / 单页 HTML）标准四步
+
+1. 落盘 `/var/www/<name>/index.html`，`chmod 644`。
+2. nginx 新 server 块：`listen 127.0.0.1:<port>; root /var/www/<name>; index index.html; location / { try_files $uri $uri/ /index.html; }` + gzip；`nginx -t` 通过后 `systemctl reload nginx`。nginx 之前是 inactive 就先 `systemctl enable --now nginx`。
+3. 加 ingress `path: ^/<prefix>(/.*)?$` → 该端口，写在同 hostname 兜底规则之前（远程下发则走 API）。
+4. 带浏览器 UA 从公网打 3 次取 http_code/size，并用 `md5sum` 比对线上文件与源文件逐字节一致——体积一致不等于内容一致（缓存/旧文件常同尺寸）。
 
 ## Pitfall: 双 cloudflared 冲突导致流量黑洞
 

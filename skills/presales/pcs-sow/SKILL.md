@@ -1,5 +1,6 @@
 ---
 name: pcs-sow
+description: 生成 PCS 口径 SOW 工作说明书
 ---
 
 # 云迁移 SOW 生成（pcs-sow）

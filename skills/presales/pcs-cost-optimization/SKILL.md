@@ -1,5 +1,6 @@
 ---
 name: pcs-cost-optimization
+description: 云成本优化与降本建议
 ---
 
 # 云成本优化方案生成（pcs-cost-optimization）

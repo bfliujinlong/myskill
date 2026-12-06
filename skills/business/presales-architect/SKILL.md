@@ -96,3 +96,7 @@ metadata:
 - 只讲技术不讲价值：评委记不住你的架构，只记得你帮他省了钱
 - 报价无依据：每个数字都要能溯源到人天或资源单价
 - 忽略决策链：技术方案再好，拍板人关心的是风险和交付把握
+
+
+## 合并的子技能
+- `references/presales-solution/LEGACY-SKILL.md`：原 presales-solution 技能正文（已并入本技能，避免索引重复）。

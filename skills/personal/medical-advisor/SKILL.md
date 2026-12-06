@@ -1,6 +1,6 @@
 ---
 name: medical-advisor
-description: "健康/医疗信息整理与报告通俗化解读助手。触发词：医学科普、报告解读、CT报告、化验单、肺栓塞、说明书、用药、症状、健康档案。定位=信息整理+通俗化+风险点标注+就医引导，明确不诊断、不处方、不替代医生，急症强制引导120/急诊。可配合 ~/personal/health/ 个人健康档案使用。"
+description: 健康/医疗信息整理与报告通俗化解读助手。触发词：医学科普、报告解读、CT报告、化验单、肺栓塞、说明书、用药、症状
 version: 0.1.0
 author: Hermes Agent
 license: MIT

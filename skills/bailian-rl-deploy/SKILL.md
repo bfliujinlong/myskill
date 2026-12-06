@@ -1,6 +1,6 @@
 ---
 name: bailian-rl-deploy
-description: End-to-end reinforcement-learning training and deployment on Alibaba Cloud Bailian / DashScope with the `bl` CLI — authorize → sandbox runtime → data & Rollout/Reward code → submit RL job → monitor → publish checkpoint → deploy & invoke. Covers bl finetune rl authorize / run / watch / logs / get / list / cancel / delete, bl finetune runtime prepare / doctor / clean, and post-training checkpoints / export / deploy. Activate whenever the user wants "reinforcement learning", "RL training", "GRPO/GSPO", "AgenticRL", "reward function", "rollout function", "math-reasoning training", "agent tool-calling training", "MTU training units", "rl run", or "submit an RL job" on Bailian / DashScope — even without saying "use bl"; do not hand-assemble commands or make the user write submit_job.py. Underspecified requests must go through the Step 0 intake (ask the user for model / data / Rollout-Reward code / billing / deploy intent) before any action — never answer a training request with doc summaries or code samples. Not for SFT / DPO / CPT / LoRA supervised fine-tuning or OPD distillation (pg_opd / teacher_model) — those go to bailian-finetune; training on other platforms, plain Q&A / coding / model selection do not trigger this skill.
+description: End-to-end reinforcement-learning training and deployment on
 ---
 
 # Bailian RL training → deployment loop (`bl finetune rl`)

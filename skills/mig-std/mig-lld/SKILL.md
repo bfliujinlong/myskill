@@ -1,5 +1,6 @@
 ---
 name: mig-lld
+description: LLD 详细设计文档生成
 ---
 
 # 详细架构设计生成（mig-lld）

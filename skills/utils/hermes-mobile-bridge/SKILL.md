@@ -1,6 +1,6 @@
 ---
 name: hermes-mobile-bridge
-description: "iPhone/Android 用 Siri 或快捷指令把 Hermes 当语音/桌面 AI 助理：OCI 中转服务 + Cloudflare 隧道暴露 + iOS 快捷指令配方。解决国内直连 Telegram 被墙、Nous 免费 API 需 tags 等问题。"
+description: iPhone/Android 用 Siri 或快捷指令把 Hermes 当语音/桌面 AI 助理：OCI 中转服务 + 
 version: 0.1.0
 author: Hermes Agent
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: ai-demo-builder
-description: "AI 演示方案工厂：一句话启动客户演示方案生产流水线。四个 Workflow——① AI 落地痛点发现 → ② 客户画像建模 + Demo 矩阵设计 → ③ 方案网页 + Demo 三件套生产 → ④ 跑通验证 + 交付。触发词：演示方案、客户演示、demo 设计、销售赋能演示、合作伙伴演示、培训方案、场景案例制作、AI 场景案例。"
+description: AI 演示方案工厂：一句话启动客户演示方案生产流水线。四个 Workflow——① AI 落地痛点发现 → ② 客户画像
 version: 1.0.0
 author: Hermes Agent (ported from WorkBuddy SkillHub ai-demo-builder)
 license: MIT

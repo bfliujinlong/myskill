@@ -1,6 +1,6 @@
 ---
 name: resume-optimizer
-description: 简历优化与多平台投递辅助（个人区 skill，与 work 技能隔离）。覆盖：简历起草/优化（中文智联51job猎聘、海外 LinkedIn/Workday）、按平台格式适配、AI 起草求职信与打招呼话术、投递进度追踪。铁律：只做「AI 起草 + 你逐条确认发送」，严禁无人值守批量自动投递（违反各平台 ToS、必封号）。触发词：优化简历/更新简历/帮我投/智联/51job/猎聘/LinkedIn/Workday/海外求职/打招呼话术。
+description: 简历优化与多平台投递辅助（个人区 skill，与 work 技能隔离）。覆盖：简历起草/优化（中文智联51job猎聘
 version: 0.1.0
 author: Hermes Agent
 license: MIT

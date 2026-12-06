@@ -1,6 +1,6 @@
 ---
 name: aws-pricing-anon
-description: 匿名获取 AWS 官方定价（无需 AK/SK、无需登录、零费用）。用于迁移评估/报价/TCO 对比时取 AWS On-Demand 真实单价。触发词：AWS 价格、AWS 报价、AWS TCO、EC2 单价、AWS 定价对比、迁移成本估算。
+description: 匿名获取 AWS 官方定价（无需 AK/SK、无需登录、零费用）
 ---
 
 # AWS 匿名定价查询（零凭据）

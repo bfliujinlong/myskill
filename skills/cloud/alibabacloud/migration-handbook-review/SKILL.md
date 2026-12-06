@@ -1,6 +1,6 @@
 ---
 name: migration-handbook-review
-description: "基于客户提供的迁移数据手册（Word / PDF / Markdown）做审阅，自动识别风险点、不一致、遗漏、合规问题，输出 Review 报告与改进建议。"
+description: 基于客户提供的迁移数据手册（Word / PDF / Markdown）做审阅，自动识别风险点、不一致、遗漏、合规问题
 description_zh: "迁移数据手册 Review 与质量审阅"
 description_en: "Migration handbook review"
 version: 1.0.1

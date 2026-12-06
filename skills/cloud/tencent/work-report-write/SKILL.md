@@ -1,6 +1,6 @@
 ---
 name: work-report-write
-description: "从零散素材（日报、任务清单、会议纪要、群聊记录、提交记录）生成结构化工作报告：周报、月报、项目进展汇报、向上汇报材料。当用户需要写周报、月报、日报、项目周报、述职汇报，或说『这周做了什么帮我整理一下』时使用。输出含关键进展、量化指标、风险阻塞、下周计划与需协调事项。"
+description: 从零散素材（日报、任务清单、会议纪要、群聊记录、提交记录）生成结构化工作报告：周报、月报、项目进展汇报、向上汇报材料
 description_zh: "工作报告撰写"
 description_en: "Draft structured work reports from scattered raw material"
 version: 1.0.2

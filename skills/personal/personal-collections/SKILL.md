@@ -1,6 +1,6 @@
 ---
 name: personal-collections
-description: 管理 ~/personal/collections/ 个人收藏素材（图片/物件/灵感）。自动建目录、复制原图、生成带品类/材质/寓意的说明 .md。与 work 素材库 ~/cloud-docs/ 隔离。触发词：收藏/存个人/我的收藏/收进个人/这件东西存个人。
+description: 管理 ~/personal/collections/ 个人收藏素材（图片/物件/灵感）。自动建目录、复制原图
 version: 0.1.0
 author: Hermes Agent
 license: MIT

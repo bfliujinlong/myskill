@@ -1,6 +1,6 @@
 ---
 name: cloud-price-bench
-description: 8 朵云统一比价框架。按规格（2c4g/4c16g/8c32g）跨云取真实公开单价，输出 USD/hr 与月费，用于迁移选型、TCO 对比、报价输入。触发词：多云比价、云选型、TCO、迁移成本、哪家云便宜、报价、AWS/Azure/阿里云/OCI/GCP/腾讯云/华为云/火山引擎 价格对比。
+description: 8 朵云统一比价框架。按规格（2c4g/4c16g/8c32g）跨云取真实公开单价，输出 USD/hr 与月费
 ---
 
 # 8 朵云统一比价（cloud-price-bench）

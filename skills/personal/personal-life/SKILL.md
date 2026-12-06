@@ -1,6 +1,6 @@
 ---
 name: personal-life
-description: 个人生活事务总入口（与 work 类 skill 物理隔离在 skills/personal/ 下）。覆盖：家人健康管理（接 medical-advisor）、个人收藏素材管理（接 personal-collections）、日常个人事务整理。触发词：个人/生活/健康/家人/收藏/我的东西/生活安排。
+description: 个人生活事务总入口（与 work 类 skill 物理隔离在 skills/personal/ 下）
 version: 0.1.0
 author: Hermes Agent
 license: MIT

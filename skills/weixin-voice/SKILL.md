@@ -1,6 +1,6 @@
 ---
 name: weixin-voice
-description: "微信(Weixin)通道对话约定: 用户主用微信(iLink bot o9cq80-GasGeoTVkNBnN3yHlaxO4@im.wechat)文字聊天, 但长回复(>~200字或含多段结构)需自动用TTS转mp3附在文字后发微信, 实现半语音体验(用户不愿换Telegram). TTS用OpenAI via Nous订阅(text_to_speech), 发送用hermes send -t weixin:<id> 'MEDIA:<path>'. 微信通道实测可收语音文件(sent成功). 短回复不附语音省token."
+description: 微信通道对话约定与回复规则
 version: 0.1.0
 author: Hermes Agent
 license: MIT

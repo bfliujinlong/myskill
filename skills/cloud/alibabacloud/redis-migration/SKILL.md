@@ -1,6 +1,6 @@
 ---
 name: redis-migration
-description: "支持 Redis 4.x–7.x 各版本到阿里云 Redis / Tair 的迁移，涵盖全量迁移、增量同步、双向同步、在线 / 离线方案选型、跨账号迁移、大 Key 处理、版本兼容性评估。"
+description: 支持 Redis 4.x–7.x 各版本到阿里云 Redis / Tair 的迁移，涵盖全量迁移、增量同步、双向同步
 description_zh: "Redis 数据库迁移到阿里云"
 description_en: "Redis migration to Alibaba Cloud"
 version: 1.0.1

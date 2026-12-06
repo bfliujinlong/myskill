@@ -1,5 +1,6 @@
 ---
 name: mig-datasync
+description: 数据同步与迁移工具选型
 ---
 
 # 数据同步方案设计（mig-datasync）

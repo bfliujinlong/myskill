@@ -1,7 +1,7 @@
 ---
 name: lilly-deliverable-pipeline
 display_name: Lilly 交付物与 HLD/LLD 流水线
-description: "Lilly AIOps/AliSCP 项目交付物生产流水线：把圆桌共识（R1–Rn 红线）与仿真/设计过程增量并入 HLD/LLD，生成黑灰禁蓝的 docx/pptx，并把设计流程沉淀为可复用资产。当用户处理 Lilly 项目的 HLD/LLD、圆桌增订并入、SOW/报价/docx 生成、交付物版本谱系或设计过程归档时激活。"
+description: Lilly AIOps/AliSCP 项目交付物生产流水线：把圆桌共识（R1–Rn 红线）与仿真/设计过程增量并入 HL
 icon: "📐"
 trigger: Lilly HLD LLD 圆桌增订 交付物 docx 报价 SOW 设计过程
 patterns:

@@ -1,6 +1,6 @@
 ---
 name: adp-app-builder
-description: "在腾讯云 ADP（智能体开发平台）上通过自然语言构建应用。当用户想搭建智能体、对话应用、知识库问答、工作流编排、多智能体协作应用，或需要设计 System Prompt、知识库切分策略、工具插件编排、评测用例、发布配置时使用。"
+description: 在腾讯云 ADP（智能体开发平台）上通过自然语言构建应用。当用户想搭建智能体、对话应用、知识库问答、工作流编排
 description_zh: "ADP 应用构建专家"
 description_en: "Build applications on Tencent Cloud ADP (Agent Development Platform) via natural language"
 version: 1.0.4

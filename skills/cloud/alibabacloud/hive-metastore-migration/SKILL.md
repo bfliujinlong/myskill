@@ -1,6 +1,6 @@
 ---
 name: hive-metastore-migration
-description: "把 Hive MetaStore（元数据库）迁移到阿里云 Data Lake MetaService 或自建 MetaStore。覆盖表/分区元数据导出、UDF/SerDe 引用迁移、Hive 版本升级与兼容、跨集群 MetaStore 同步。"
+description: 把 Hive MetaStore（元数据库）迁移到阿里云 Data Lake MetaService 或自建 MetaS
 description_zh: "Hive MetaStore 元数据迁移与同步"
 description_en: "Hive MetaStore metadata migration"
 version: 1.0.1

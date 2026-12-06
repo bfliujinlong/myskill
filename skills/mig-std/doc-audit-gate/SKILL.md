@@ -1,6 +1,6 @@
 ---
 name: doc-audit-gate
-description: "【闸门 skill，强制过检】任何对外交付文档（SOW / 报价单 / HLD / LLD / 投标技术标 / 方案建议书 / 会议纪要 / 交付报告）在发给客户、上传钉钉飞书、或落盘终稿前，必须先过本闸门。做三件事：① 去 AI 味（检出并改写黑话、空洞开场、机械三段式、AI 累牍连篇、无信息量铺陈）；② 事实与红线审计（虚构人名/证书/案例、金额臆造、数字跨章不一致、未标待确认）；③ 版式与色系合规（厂家色系是否按项目厂家套对、投标技术标是否黑灰无蓝）。过检输出审计报告 + 扣分，总分 < 80 或任一红线命中 = **不得交付**，必须回到上游 skill 修改后重检。辅助脚本 `scripts/ai_smell_scan.py` 做机器可检部分（黑话词表、句式、篇幅、占位符残留、色值核验），语言风格与事实一致性由本 skill 人工判读。"
+description: 【闸门 skill，强制过检】任何对外交付文档（SOW / 报价单 / HLD / LLD / 投标技术标 / 方案建议
 风险等级: 只读
 输入参数: "待审文档路径（md/docx）、文档类型（sow|quotation|hld|lld|bid|proposal|minutes|report）、交付对象（客户|内部）、项目厂家（alibaba|tencent|aws|azure|anchnet|none）"
 依赖工具: [read_file, execute_code]

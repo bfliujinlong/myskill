@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-word
-description: 对 Word (.docx) 文件执行脱敏处理。使用 python-docx 读取和修改文档内容，将真实客户标识替换为代号或 [REDACTED]，保留 SLA 数值、指标结构、表格数据等业务信息。处理正文、表格、页眉页脚、批注。
+description: 对 Word (.docx) 文件执行脱敏处理。使用 python-docx 读取和修改文档内容
 ---
 
 # Word 脱敏 Skill

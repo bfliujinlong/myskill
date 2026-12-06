@@ -1,6 +1,6 @@
 ---
 name: mingdao-timesheet-audit
-description: 明道云（mingdao.anchnet.com）工时确认单合理性核查。当需要检查工时填报是否合理、审计合作伙伴/员工工时、查看"记录-确认中"审批单、发现周末工时 / 0 小时记录 / 重复填报 / 周期错配 / 缺少工作内容时使用。覆盖登录、表格提取、规则核查、报告输出全流程。触发词：检查工时、工时核查、工时确认、工时审核、明道云工时、timesheet audit。
+description: 明道云（mingdao.anchnet.com）工时确认单合理性核查。当需要检查工时填报是否合理
 agent_created: true
 ---
 

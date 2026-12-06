@@ -1,6 +1,6 @@
 ---
 name: auto-disk-guard
-description: "系统盘空间守护：自动巡检+清理，阈值可配，安全红线保护业务目录。当系统盘使用率超过阈值时自动清理可安全删除的缓存/日志/临时文件。"
+description: 系统盘空间守护：自动巡检+清理，阈值可配，安全红线保护业务目录
 triggers:
   - disk full
   - cleanup disk

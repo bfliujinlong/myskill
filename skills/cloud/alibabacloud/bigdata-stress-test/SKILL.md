@@ -1,6 +1,6 @@
 ---
 name: bigdata-stress-test
-description: "对大数据组件（Hive / Spark / Flink / MaxCompute / Hologres / OSS）进行压测，验证集群在预期负载下的稳定性、性能基线、扩展性。覆盖数据准备、压测脚本、监控指标、报告生成。"
+description: 对大数据组件（Hive / Spark / Flink / MaxCompute / Hologres / OSS）进行
 description_zh: "大数据组件压测与性能基线"
 description_en: "Big data stress testing and benchmarking"
 version: 1.0.1

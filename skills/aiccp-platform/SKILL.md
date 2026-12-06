@@ -1,6 +1,6 @@
 ---
 name: aiccp-platform
-description: "AICCP（AI Cloud Consulting Platform）平台架构与开发规范：Vue3/FastAPI/PostgreSQL16/Redis/MinIO，Docker 5 容器，三层架构，AI 四段式调用。开发、排障、部署 AICCP 时触发。"
+description: AICCP（AI Cloud Consulting Platform）平台架构与开发规范：Vue3/FastAPI/Po
 version: 1.0.0
 author: jinlongliu
 license: MIT

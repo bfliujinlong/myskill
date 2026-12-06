@@ -1,6 +1,6 @@
 ---
 name: oss-realtime-migration
-description: "基于阿里云数据传输服务 DTS / DataX / 自建反向代理，实现对象存储与关系型数据库的实时数据同步。覆盖 OSS → OSS、OSS → Data Lake、跨云实时同步、断点续传、冲突解决。"
+description: 基于阿里云数据传输服务 DTS / DataX / 自建反向代理，实现对象存储与关系型数据库的实时数据同步
 description_zh: "对象存储实时同步与持续数据集成"
 description_en: "Realtime object storage sync"
 version: 1.0.1

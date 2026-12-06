@@ -1,6 +1,6 @@
 ---
 name: pi-agent
-description: Use Pi Agent (OpenRouter coding assistant) for code analysis, generation, and review. Trigger when user says "使用 pi" / "pi 分析" / "pi 审查" / "pi 写" / "用 pi".
+description: Use Pi Agent (OpenRouter coding assistant) for code analysis
 version: 1.0.0
 ---
 

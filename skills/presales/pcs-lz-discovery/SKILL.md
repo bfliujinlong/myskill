@@ -1,5 +1,6 @@
 ---
 name: pcs-lz-discovery
+description: Landing Zone 现状发现与盘点
 ---
 
 # Landing Zone 发现问题清单生成（pcs-lz-discovery）

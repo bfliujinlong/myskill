@@ -1,6 +1,6 @@
 ---
 name: hotspot-data-handler
-description: '识别并处理大数据平台中的"热点库 / 热点表 / 热点行"问题。基于访问日志与表结构，给出冷热分层、分库分表、查询改写、缓存引入、限流降级等解决方案，适配阿里云 MaxCompute / Hologres / PolarDB 等。'
+description: 识别并处理大数据平台中的"热点库 / 热点表 / 热点行"问题。基于访问日志与表结构，给出冷热分层、分库分表、查询改写
 description_zh: "数据热点库识别与处理方案"
 description_en: "Hotspot data table identification and remediation"
 version: 1.0.1

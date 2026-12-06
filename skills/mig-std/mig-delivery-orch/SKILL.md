@@ -1,6 +1,6 @@
 ---
 name: mig-delivery-orch
-description: "云迁移阶段 04 实施编排：按业务迁移/LandingZone/大数据迁移/Well-Architected 四条轨道展开 151 条真实 Action 看板，计算阶段工时、阶段出口门禁、依赖关系、关键路径与工作日日历，输出 delivery_orch.md + json。触发词：实施编排、交付编排、实施计划、交付计划、Action 看板、任务编排、实施排期、工时看板。"
+description: 云迁移阶段 04 实施编排：按业务迁移/LandingZone/大数据迁移/Well-Architected 四条轨道展
 version: 2026-10-31.001
 author: Hermes Agent
 license: MIT

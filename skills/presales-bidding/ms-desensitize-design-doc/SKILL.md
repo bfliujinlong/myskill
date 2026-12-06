@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-design-doc
-description: 对 HLD/LLD 设计文档执行脱敏处理。处理架构设计文档中的网络拓扑、IP 规划、主机名、配置参数、安全策略等敏感信息。支持 Markdown/Word 格式的设计文档，特别关注架构图描述、配置代码块、网络规划表。
+description: 对 HLD/LLD 设计文档执行脱敏处理。处理架构设计文档中的网络拓扑、IP 规划、主机名、配置参数
 ---
 
 # HLD/LLD 设计文档脱敏 Skill

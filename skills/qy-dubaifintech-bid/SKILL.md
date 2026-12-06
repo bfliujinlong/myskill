@@ -1,6 +1,6 @@
 ---
 name: qy-dubaifintech-bid
-description: "QY-DubaiFintech 云迁移报价项目档案：AWS→阿里云迪拜 me-east-1，76 EC2/27 DB/45 Redis/51TB/5 源区，目标 2AZ 双活。做该项目报价、AC-MIG 人天测算、中英双语 SOW 输出时触发。"
+description: QY-DubaiFintech 云迁移报价项目档案：AWS→阿里云迪拜 me-east-1
 version: 1.0.0
 author: jinlongliu
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-excel
-description: 对 Excel (.xlsx) 文件执行脱敏处理。使用 openpyxl 读取和修改工作簿，将真实客户标识替换为代号或 [REDACTED]，保留 SLA 数值、计价公式、RACI 矩阵等业务数据。处理所有 Sheet、单元格、图表标题、批注。
+description: 对 Excel (.xlsx) 文件执行脱敏处理。使用 openpyxl 读取和修改工作簿
 ---
 
 # Excel 脱敏 Skill

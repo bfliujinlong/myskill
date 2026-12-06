@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-markdown
-description: 对 Markdown (.md) 文件执行脱敏处理。将真实客户标识（客户名、IP、主机名、域名、账号、凭据）替换为代号或 [REDACTED]，同时保留 SLA 数值、指标结构、排除条款等业务信息。适用于将 L2 原始材料脱敏后移入 L1 的场景。
+description: 对 Markdown (.md) 文件执行脱敏处理。将真实客户标识（客户名、IP、主机名、域名、账号
 ---
 
 # Markdown 脱敏 Skill

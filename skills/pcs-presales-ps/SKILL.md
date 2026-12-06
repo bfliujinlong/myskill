@@ -1,6 +1,6 @@
 ---
 name: pcs-presales-ps
-description: "PCS上云服务交付体系知识库。从飞书 Wiki「上云服务交付体系」迁移至 Knodo。覆盖售前Bidding和交付Professional Service两大业务领域，按00-99目录纪律组织素材。"
+description: PCS上云服务交付体系知识库。从飞书 Wiki「上云服务交付体系」迁移至 Knodo
 version: 1.0.0
 author: jinlongliu
 license: MIT

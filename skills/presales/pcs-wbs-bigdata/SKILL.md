@@ -1,5 +1,6 @@
 ---
 name: pcs-wbs-bigdata
+description: 大数据迁移 WBS 与工作量评估
 ---
 
 # 大数据迁移 WBS 生成（pcs-wbs-bigdata）

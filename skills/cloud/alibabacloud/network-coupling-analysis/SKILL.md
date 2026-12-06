@@ -1,6 +1,6 @@
 ---
 name: network-coupling-analysis
-description: "梳理目标系统的网络拓扑（VPC、子网、安全组、路由、NAT、专线、负载均衡），绘制迁移前后的网络架构图，识别跨可用区/跨地域流量与安全边界。在云迁移、网络重构、混合云架构、安全合规审计场景下使用。"
+description: 梳理目标系统的网络拓扑（VPC、子网、安全组、路由、NAT、专线、负载均衡），绘制迁移前后的网络架构图
 description_zh: "网络解耦关系与拓扑图绘制"
 description_en: "Network topology and dependency mapping"
 version: 1.0.1

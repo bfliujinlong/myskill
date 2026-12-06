@@ -1,6 +1,6 @@
 ---
 name: spreadsheet-delivery
-description: "生成 Excel/表格类交付物（报价单、工作量预估、Landing Zone 清单等），严格克隆用户提供的 xlsx 模板——字体/颜色/合并单元格/列宽/公式 100% 继承。触发词：报价单、xlsx、按模板、生成表格、工作量预估、人天拆解、客户模板。"
+description: 生成 Excel/表格类交付物（报价单、工作量预估、Landing Zone 清单等）
 version: 0.1.0
 author: Hermes Agent
 license: MIT

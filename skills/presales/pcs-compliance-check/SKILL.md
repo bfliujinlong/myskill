@@ -1,5 +1,6 @@
 ---
 name: pcs-compliance-check
+description: 合规性检查：等保与行业规范
 ---
 
 # 安全合规自评检查（pcs-compliance-check）

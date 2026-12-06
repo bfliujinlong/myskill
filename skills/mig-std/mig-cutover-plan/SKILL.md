@@ -1,5 +1,6 @@
 ---
 name: mig-cutover-plan
+description: 割接计划与回滚方案
 ---
 
 # 切换计划生成（通用，mig-cutover-plan）

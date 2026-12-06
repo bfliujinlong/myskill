@@ -1,6 +1,6 @@
 ---
 name: hive-migration
-description: "Hive 表结构、数据、UDF 迁移到阿里云 MaxCompute / Data Lake。覆盖 HiveQL → MaxCompute SQL 转换、分区策略映射、自定义 UDF 重写、Hive MetaStore 同步。"
+description: Hive 表结构、数据、UDF 迁移到阿里云 MaxCompute / Data Lake
 description_zh: "Hive 数据迁移到阿里云"
 description_en: "Hive data migration to Alibaba Cloud"
 version: 1.0.1

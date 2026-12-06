@@ -1,6 +1,6 @@
 ---
 name: hdfs-migration
-description: "把 HDFS 上的数据迁移到阿里云 OSS / Data Lake / MaxCompute 湖仓。覆盖 DistCp / Hadoop OSS 适配器 / DataX / 闪电立方，支持分批、断点续传、压缩格式保留、权限迁移。"
+description: 把 HDFS 上的数据迁移到阿里云 OSS / Data Lake / MaxCompute 湖仓
 description_zh: "HDFS 数据迁移到阿里云"
 description_en: "HDFS data migration to Alibaba Cloud"
 version: 1.0.1

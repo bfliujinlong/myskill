@@ -1,5 +1,6 @@
 ---
 name: pcs-arch-6r
+description: 6R 迁移策略评估与选型
 ---
 
 # 迁移架构方案设计（pcs-arch-6r）

@@ -1,6 +1,6 @@
 ---
 name: sql-compatibility-assess
-description: "对源 SQL 脚本进行复杂度分析与跨引擎兼容性评估。覆盖 Oracle、MySQL、PostgreSQL、SQL Server、Hive、Spark 等引擎到阿里云目标（RDS / PolarDB / Hologres / MaxCompute）的迁移场景。给出每条语句的兼容度等级与改造建议。"
+description: 对源 SQL 脚本进行复杂度分析与跨引擎兼容性评估。覆盖 Oracle、MySQL、PostgreSQL
 description_zh: "SQL 兼容度评估与迁移风险量化"
 description_en: "SQL compatibility and cross-engine assessment"
 version: 1.0.1

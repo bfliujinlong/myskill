@@ -1,5 +1,6 @@
 ---
 name: pcs-meeting-minutes
+description: 会议纪要整理与待办提取
 ---
 
 # 会议纪要结构化（pcs-meeting-minutes）

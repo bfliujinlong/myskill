@@ -1,6 +1,6 @@
 ---
 name: migration-team
-description: "端到端云迁移交付团队编排：七阶段（方案→计划→执行→实现→交付→验收→收尾）统一编排，PM 为 Result Owner 持有 state.json，按阶段调度 6 个角色 agent（架构师/工程师/数据库/大数据/安全/财务）。触发词：组队、team、端到端、全流程、项目编排、迁移团队、从方案到验收、交付流水线。"
+description: 端到端云迁移交付团队编排：七阶段（方案→计划→执行→实现→交付→验收→收尾）统一编排
 version: 0.2.0
 author: Hermes Agent
 license: MIT

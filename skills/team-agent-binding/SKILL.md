@@ -35,6 +35,20 @@ allowed-tools: Read, Write
 **agent 是唯一枢纽**：向上声明归属 team，向下用白名单锁 MCP + skill。
 三条单向依赖 Team -> Agent -> {MCP, Skill}，改 skill 不动 agent，改 agent 不动 team。
 
+### ⚠️ 实测纠正（2026-12-03，Hermes v0.22.5）
+
+**Hermes 根本没有 `agents:` 配置段**，`~/.hermes/agents/*.md` 不被任何加载器引用——照上面目录结构放文件，岗位卡就是纸面架构，一个都不会生效。
+
+实测证据：`config_defaults.py` 无 `agents` key；`prompt_builder.py` 只认 CWD 链上的 `AGENTS.md`/`AGENTS.override.md`；`/agents` 斜杠命令只是「看后台进程」。
+
+**正确接线方式 = 编译成原生 `personalities`**：
+- `hermes_cli/personality.py` 读根级 `personalities:` 与 `agent.personalities:`（后者优先）
+- 结构 `{name: system_prompt}` 或 `{name: {description, system_prompt, tone, style}}`
+- 切换用 `/personality <name>`，`/personality none` 关闭；默认 `display.personality: ''` 即不激活
+- 编译脚本：`~/skills_archive/wire_agents.py`（读 agents/*.md → 前置身份句 → 丢弃引用不存在 skill 的条目行 → 追加顶层 `personalities:` 块 + 时间戳备份 + 用官方 `available_personalities()` 自验收）
+
+**注意**：岗位卡里引用的 skill 若已被归档合并，必须在编译时剔除对应条目行，否则 prompt 指向不存在的路径。编译后必须跑一次 `available_personalities(cfg)` 确认 21/21 全部可解析。
+
 ## 2. Agent 定义模板（每个 agent 一份）
 
 ```markdown

@@ -1,6 +1,6 @@
 ---
 name: dataworks-workflow-gen
-description: "基于源 SQL / ETL 脚本自动生成 DataWorks 工作流与调度作业。覆盖 ODPS SQL、ODPS MR、Shell、Python、DI 离线同步节点；支持参数化、调度周期配置、依赖关系。"
+description: 基于源 SQL / ETL 脚本自动生成 DataWorks 工作流与调度作业。覆盖 ODPS SQL、ODPS MR
 description_zh: "DataWorks 工作流与作业生成"
 description_en: "DataWorks workflow and task generation"
 version: 1.0.1

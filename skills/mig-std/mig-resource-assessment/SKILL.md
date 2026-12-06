@@ -1,6 +1,6 @@
 ---
 name: mig-resource-assessment
-description: "项目启动阶段，当用户要求「核验资源规模、采集源端真实资源、出具资源评估报告」时，基于系统清单做初始资源评估并输出评估报告。主触发是目标产物（评估报告），不是已有清单。能力边界：只做只读资源采集与规模评估；不做系统级深度调研（mig-system-survey）、不测算报价与不写 SOW。"
+description: 项目启动阶段，当用户要求「核验资源规模、采集源端真实资源、出具资源评估报告」时
 风险等级: 只读
 输入参数: "系统清单（来自 mig-project-intake）、源云账号凭据或只读授权、目标云平台、采集时间窗口"
 依赖工具: [mcp__alicloud, mcp__aws, mcp__azure, mcp__hwecs, mcp__hwrds, mcp__hwevs, mcp__hwvpc, mcp__hwobs, read_file, write_file, execute_code]

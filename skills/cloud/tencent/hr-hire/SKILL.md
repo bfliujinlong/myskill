@@ -1,6 +1,6 @@
 ---
 name: hr-hire
-description: "面向招聘方的招聘助手：撰写岗位 JD、解析简历并输出带证据的匹配评分卡、生成面试提纲与评分表、候选人沟通话术、招聘漏斗分析。当用户需要招人、写 JD、筛简历、安排面试、评估候选人、发 offer 或做招聘复盘时使用。内置反歧视合规红线，禁止基于性别、年龄、婚育等与岗位无关因素筛选。"
+description: 面向招聘方的招聘助手：撰写岗位 JD、解析简历并输出带证据的匹配评分卡、生成面试提纲与评分表、候选人沟通话术
 description_zh: "乙方招聘助手，面向招聘者"
 description_en: "Recruiting assistant for hiring managers"
 version: 1.0.2

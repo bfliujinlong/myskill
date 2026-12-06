@@ -1,6 +1,6 @@
 ---
 name: document-library-ingest
-description: "批量文档入库：用户一次性丢来多份 xlsx/docx（调研表、LLD、交付物、checklist 等），提取全文/结构生成索引、归档到统一目录、把清单写进 memory，供后续按需引用产出方案/架构图/报价。"
+description: 批量文档入库：用户一次性丢来多份 xlsx/docx（调研表、LLD、交付物、checklist 等）
 version: 0.1.0
 author: Hermes Agent
 license: MIT

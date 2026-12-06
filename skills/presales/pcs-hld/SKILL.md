@@ -1,5 +1,6 @@
 ---
 name: pcs-hld
+description: HLD 高层设计文档生成
 ---
 
 # 高级架构设计生成（pcs-hld）

@@ -1,5 +1,6 @@
 ---
 name: pcs-quotation
+description: 报价单测算与生成
 ---
 
 # 云迁移报价生成（pcs-quotation）

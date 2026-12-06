@@ -1,6 +1,6 @@
 ---
 name: mig-sizing-advice
-description: "云迁移阶段 03 选型：把源端资源清单（vCPU/内存/存储/引擎版本/峰值利用率）折算为目标云规格档位与实例族建议，输出 sizing_advice.md + json。触发词：选型建议、规格折算、目标云规格、sizing、right-sizing、资源清单转规格。"
+description: 云迁移阶段 03 选型：把源端资源清单（vCPU/内存/存储/引擎版本/峰值利用率）折算为目标云规格档位与实例族建议
 version: 2026-10-31.001
 author: Hermes Agent
 license: MIT

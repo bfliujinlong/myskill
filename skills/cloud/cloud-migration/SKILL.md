@@ -249,3 +249,11 @@ print(f"\n开口项(责任人+是否已修复同空): {blank}, 均一致率<90%�
 ### IaC 单独报价
 - 单独 xlsx，金额 = 主报价对应 WS3 包（如 AIA：架构师 60×¥2,500 + 工程师 180×¥1,900 = 不含税 ¥492,000 / 含税 ¥521,520）。
 - 风险预留（共享）只计在主报价，IaC 文件不重复计列，仅在特别说明引用。
+
+
+## 合并的子技能
+- `references/cloud-migration-planning/LEGACY-SKILL.md`：原 cloud-migration-planning 技能正文（已并入本技能，避免索引重复）。
+
+
+## 合并的子技能
+- `references/cloud-migration-pm/LEGACY-SKILL.md`：原 cloud-migration-pm 技能正文（已并入本技能，避免索引重复）。

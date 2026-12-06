@@ -1,5 +1,6 @@
 ---
 name: pcs-wbs-migration
+description: 迁移 WBS 与工作量评估
 ---
 
 # 迁移项目 WBS 生成（pcs-wbs-migration）

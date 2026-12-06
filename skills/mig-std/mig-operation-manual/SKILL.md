@@ -1,6 +1,6 @@
 ---
 name: mig-operation-manual
-description: "云迁移阶段 03 运维手册：按网络/安全/计算/存储/数据库/监控/割接七域生成标准化 Runbook 集（五要素：触发/前置/步骤/验证/回滚），输出 operation_manual.md + json。触发词：运维手册、Runbook、操作手册、runbook、运维 SOP、巡检手册。"
+description: 云迁移阶段 03 运维手册：按网络/安全/计算/存储/数据库/监控/割接七域生成标准化 Runbook 集（五要素：触发
 version: 2026-10-31.001
 author: Hermes Agent
 license: MIT

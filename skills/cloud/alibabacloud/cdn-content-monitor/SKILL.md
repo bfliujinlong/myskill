@@ -1,6 +1,6 @@
 ---
 name: cdn-content-monitor
-description: "在 CDN / WAF / NAT 网关上部署的内容监测能力，识别图片 / 视频 / 文本中的违规内容（涉黄 / 涉政 / 暴恐 / 违法广告），触发自动告警与处置（屏蔽 / 限流 / 下架 / 转人工）。"
+description: 在 CDN / WAF / NAT 网关上部署的内容监测能力
 description_zh: "CDN / WAF 上的内容监测与自动处置"
 description_en: "CDN content moderation and auto handling"
 version: 1.0.1

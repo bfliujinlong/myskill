@@ -1,6 +1,6 @@
 ---
 name: ddl-compat-check
-description: "检测 SQL DDL 语句（CREATE / ALTER / DROP / TRUNCATE / RENAME / COMMENT）在阿里云目标引擎（RDS / PolarDB / Hologres / MaxCompute）上的兼容性，标记不兼容项并给出等价改写建议。"
+description: 检测 SQL DDL 语句（CREATE / ALTER / DROP / TRUNCATE / RENAME / CO
 description_zh: "DDL 兼容度检测与等价改写"
 description_en: "DDL compatibility check and rewriting"
 version: 1.0.1

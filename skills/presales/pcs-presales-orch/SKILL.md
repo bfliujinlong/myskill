@@ -1,5 +1,6 @@
 ---
 name: pcs-presales-orch
+description: 售前全流程编排：RFP 到报价
 ---
 
 # PCS 售前全流程编排（pcs-presales-orch）

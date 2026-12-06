@@ -1,5 +1,6 @@
 ---
 name: pcs-risk-assessment
+description: 迁移风险评估与分级
 ---
 
 # 安全风险评估（pcs-risk-assessment）

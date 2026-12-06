@@ -1,5 +1,6 @@
 ---
 name: pcs-factsheet
+description: 客户现状 Factsheet 生成
 ---
 
 # 项目 Fact Sheet 生成（pcs-factsheet）

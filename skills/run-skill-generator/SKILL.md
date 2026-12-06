@@ -1,6 +1,6 @@
 ---
 name: run-skill-generator
-description: Generate a "run this project" skill (run-<unit>) with a real driver harness for any app, service, CLI, TUI, or library - launch it, drive it, screenshot it, commit the driver. 当用户要求为某项目生成可运行/可驱动的 skill、说"run-skill-generator"、"把这个项目做成 run skill"、"导出项目运行能力"时使用。
+description: Generate a "run this project" skill (run-<unit>) with a real
 version: 1.0.1
 author: "imported skill (source /data/skills-src/run-skill-generator)"
 ---

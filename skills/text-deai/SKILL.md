@@ -1,6 +1,6 @@
 ---
 name: text-deai
-description: "去除中文（及英文）文本中的 AI 写作痕迹，让文字读起来像真人写的。当用户要求『去AI味』『降AI味』『去AI化』『AI痕迹』『改写得更自然』『润色』『像人话』时使用。识别并修复：AI 高频词汇、破折号滥用、对仗排比堆叠、『不是…而是…』假靶子、三段式套路、公式化结尾、虚假客观、情感与细节缺失等问题。"
+description: 去除中文（及英文）文本中的 AI 写作痕迹，让文字读起来像真人写的
 description_zh: "去除文本中的 AI 写作痕迹，让文字读起来更像人类写作"
 description_en: "Remove AI writing patterns from Chinese/English text and make it read natural"
 version: 1.0.1

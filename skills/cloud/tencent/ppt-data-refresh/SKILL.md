@@ -1,6 +1,6 @@
 ---
 name: ppt-data-refresh
-description: "刷新 PowerPoint（.pptx）pitch deck、汇报材料中的业务数据：扫描数据点、按映射回写数字/表格/图表数据、保留原样式，输出变更清单与差异报告。当用户需要更新 deck 中的 KPI、财务数据、用户数、季度数据，或要求『刷新 PPT 数据』『更新 pitch deck』时使用。"
+description: 刷新 PowerPoint（.pptx）pitch deck、汇报材料中的业务数据：扫描数据点
 description_zh: "刷新 PowerPoint pitch deck 中的数据"
 description_en: "Refresh data points inside a PowerPoint pitch deck while preserving formatting"
 version: 1.0.1

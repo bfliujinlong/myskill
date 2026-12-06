@@ -1,6 +1,6 @@
 ---
 name: mig-cloud-adapter
-description: "项目启动阶段，当用户要求「采集云上资源/核对清单/查真实配置」时，按源云类型分派到对应云的 MCP 服务器，只读采集并输出统一 Inventory JSON。触发条件：已有云账号凭据、要求采集源端真实资源、核对系统清单与云上实际是否一致。能力边界：只做只读采集与统一格式输出，不做规模评估与选型（mig-resource-assessment）、不修改任何云上资源、不做写操作。"
+description: 项目启动阶段，当用户要求「采集云上资源/核对清单/查真实配置」时，按源云类型分派到对应云的 MCP 服务器
 依赖工具: [mcp__alicloud, mcp__aws, mcp__azure, mcp__hwecs, mcp__hwrds, mcp__hwevs, mcp__hwvpc, mcp__hwobs, mcp__awslabs_aws_pricing_mcp_server__get_pricing, read_file, write_file, terminal]
 风险等级: 只读
 skill依赖: []

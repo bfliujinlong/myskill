@@ -1,6 +1,6 @@
 ---
 name: workbuddy-rules
-description: "WorkBuddy 全局公约与四类规则：云迁移交付规范（AC-MIG 定价/SOW 14 章）、编码规范（三层架构/AI 四段式）、售前报价规范（双语/去AI味）、输出风格。涉及报价、SOW、方案文档、代码规范、交付物格式时触发。"
+description: WorkBuddy 全局公约与四类规则：云迁移交付规范（AC-MIG 定价/SOW 14 章）
 version: 1.0.0
 author: jinlongliu
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: memory-token-saver
-description: Use when 要省 token：记忆写本地文件而非每轮注入、精简 MEMORY.md、按需检索归档。触发词：省token / token 优化 / 记忆写本地 / context 太占。
+description: Use when 要省 token：记忆写本地文件而非每轮注入、精简 MEMORY.md、按需检索归档
 ---
 
 # Memory Token Saver

@@ -37,6 +37,7 @@
 ### 平台 / 工具
 - `weixin-voice` — 微信语音（注：微信无原生语音，实际走 Telegram）
 - `hermes-agent` / `hermes-config-*` / `hermes-env-backup`
+- `agent-forge` — skillsmaxxing 技能工厂：把跑通的工作流蒸馏成 SKILL.md + references + 判据（五步循环 / 失败即停 / 质量闸门）
 
 ## 边界约定
 - 用户说「客户/方案/报价/迁移/FDE/商务/云」→ 走本 work 区

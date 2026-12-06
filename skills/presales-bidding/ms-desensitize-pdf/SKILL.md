@@ -1,6 +1,6 @@
 ---
 name: ms-desensitize-pdf
-description: 对 PDF (.pdf) 文件执行脱敏处理。使用 pdfplumber/PyPDF2 提取文本，脱敏后重新生成 PDF。对于扫描版 PDF，先 OCR 提取文本再脱敏。保留 SLA 数值、表格数据、图表内容。
+description: 对 PDF (.pdf) 文件执行脱敏处理。使用 pdfplumber/PyPDF2 提取文本，脱敏后重新生成 PDF
 ---
 
 # PDF 脱敏 Skill

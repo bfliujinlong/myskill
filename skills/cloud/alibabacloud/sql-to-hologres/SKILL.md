@@ -1,6 +1,6 @@
 ---
 name: sql-to-hologres
-description: "把 Oracle / MySQL / PostgreSQL / Hive / Spark SQL 转换为阿里云 Hologres 兼容 SQL。处理函数差异、类型映射、JOIN 语法、窗口函数、分页语法。"
+description: 把 Oracle / MySQL / PostgreSQL / Hive / Spark SQL 转换为阿里云 Holo
 description_zh: "SQL 转换到 Hologres（兼容 PG / 实时数仓）"
 description_en: "SQL conversion to Hologres"
 version: 1.0.1

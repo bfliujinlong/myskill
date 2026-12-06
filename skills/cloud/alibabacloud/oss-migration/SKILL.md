@@ -1,6 +1,6 @@
 ---
 name: oss-migration
-description: "把本地或 AWS S3 / Azure Blob / GCP GCS 等对象存储迁移到阿里云 OSS。覆盖全量迁移、增量同步、跨账号 / 跨地域、断点续传、传输加密、带宽控制、校验。"
+description: 把本地或 AWS S3 / Azure Blob / GCP GCS 等对象存储迁移到阿里云 OSS。覆盖全量迁移
 description_zh: "对象存储迁移到阿里云 OSS"
 description_en: "Object storage migration to Alibaba OSS"
 version: 1.0.1

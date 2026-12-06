@@ -1,5 +1,6 @@
 ---
 name: pcs-lz-estimate
+description: Landing Zone 规模与工时估算
 ---
 
 # Landing Zone 成本估算（pcs-lz-estimate）

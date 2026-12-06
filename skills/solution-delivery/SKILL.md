@@ -1,6 +1,6 @@
 ---
 name: solution-delivery
-description: "方案交付工程师：一键产出三类交付物——①架构图（输出标准 .drawio 文件，draw.io/Visio 均可打开，可选 .vdx）；②快速 Demo（生成可演示的 HTML 原型/CLI 脚本）；③方案文档（结构化 markdown，可转 Word/PDF）。触发词：画架构图、输出 drawio、输出 visio、做 demo、快速演示、出方案、技术方案、方案文档、架构设计。"
+description: 方案交付工程师：一键产出三类交付物——①架构图（输出标准 .drawio 文件，draw.io/Visio 均可打开
 version: 0.1.0
 author: Hermes Agent
 license: MIT
